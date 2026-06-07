@@ -1,0 +1,15 @@
+{
+  "name": "spine",
+  "owner": {
+    "name": "Rapid Flow Automation"
+  },
+  "description": "RFA's open-source Claude Code harness — the Spine plugin.",
+  "plugins": [
+    {
+      "name": "spine",
+      "source": "./plugins/spine",
+      "description": "Portfolio-general Claude Code harness — session hooks, code-rule files, continuity scaffolds, skills, and MCP config for consistent build discipline on any project.",
+      "license": "MIT"
+    }
+  ]
+}

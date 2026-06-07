@@ -1,0 +1,10 @@
+{
+  "name": "spine",
+  "description": "Portfolio-general Claude Code harness — session hooks, code-rule files, continuity scaffolds, skills, and MCP config for consistent build discipline on any project.",
+  "author": {
+    "name": "Rapid Flow Automation"
+  },
+  "homepage": "https://github.com/rapidflowautomation/spine",
+  "repository": "https://github.com/rapidflowautomation/spine",
+  "license": "MIT"
+}

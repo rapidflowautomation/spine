@@ -1,0 +1,12 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+*.swp
+
+# Logs
+*.log
+
+# Local Claude Code settings (never ship machine-local config)
+.claude/settings.local.json
