@@ -1,0 +1,31 @@
+<svg viewBox="0 0 1280 640" xmlns="http://www.w3.org/2000/svg" font-family="ui-monospace,'SF Mono','JetBrains Mono',Menlo,Consolas,monospace">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#18212F" stroke-width="1"/></pattern>
+    <radialGradient id="glow" cx="34%" cy="50%" r="60%"><stop offset="0%" stop-color="#F4A24B" stop-opacity="0.15"/><stop offset="100%" stop-color="#F4A24B" stop-opacity="0"/></radialGradient>
+    <linearGradient id="cord" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#F4A24B" stop-opacity="0.12"/><stop offset="50%" stop-color="#F4A24B" stop-opacity="0.65"/><stop offset="100%" stop-color="#F4A24B" stop-opacity="0.12"/></linearGradient>
+  </defs>
+  <rect width="1280" height="640" fill="#0B0F17"/>
+  <rect width="1280" height="640" fill="url(#grid)"/>
+  <rect width="1280" height="640" fill="url(#glow)"/>
+  <rect x="0" y="0" width="1280" height="3" fill="#F4A24B" opacity="0.55"/>
+  <text x="96" y="330" font-size="150" font-weight="700" fill="#E9EEF5" letter-spacing="-6">spine</text>
+  <rect x="556" y="234" width="38" height="98" fill="#F4A24B"/>
+  <text x="100" y="392" font-size="30" fill="#8C9AAD" letter-spacing="0.4">The Claude Code harness — packaged.</text>
+  <text x="100" y="452" font-size="25" fill="#5C6878">$ <tspan fill="#F4A24B">/plugin</tspan> <tspan fill="#AEB9C7">install spine@spine</tspan></text>
+  <text x="100" y="520" font-size="18" fill="#46505F" letter-spacing="2">rapidflowautomation/spine   ·   MIT   ·   v1.0.0</text>
+  <line x1="1080" y1="130" x2="1080" y2="510" stroke="url(#cord)" stroke-width="4"/>
+  <g fill="#F4A24B">
+    <rect x="1046" y="142" width="68"  height="20" rx="10"/>
+    <rect x="1030" y="216" width="100" height="20" rx="10"/>
+    <rect x="1020" y="290" width="120" height="20" rx="10"/>
+    <rect x="1030" y="364" width="100" height="20" rx="10"/>
+    <rect x="1046" y="438" width="68"  height="20" rx="10"/>
+  </g>
+  <g fill="#6C7A8C" font-size="18" text-anchor="end">
+    <text x="1005" y="157">hooks</text>
+    <text x="1005" y="231">rules</text>
+    <text x="1005" y="305">skills</text>
+    <text x="1005" y="379">scaffolds</text>
+    <text x="1005" y="453">mcp</text>
+  </g>
+</svg>
