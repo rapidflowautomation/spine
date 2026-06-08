@@ -1,0 +1,13 @@
+{
+  "_schema": {
+    "description": "Machine-readable proof ledger — one row per verifiable user-facing capability.",
+    "invariant": "passes:true requires a non-null e2e (a named, passing end-to-end test). No green claim without a test.",
+    "row_fields": {
+      "id": "stable kebab-case identifier",
+      "title": "human-readable capability",
+      "passes": "boolean — true ONLY when e2e is non-null and passing",
+      "e2e": "path to the passing end-to-end test, or null"
+    }
+  },
+  "features": []
+}

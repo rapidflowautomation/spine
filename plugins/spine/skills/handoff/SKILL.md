@@ -47,3 +47,21 @@ session produced, what was committed, and reference the prior session's key comm
 4. Print: `HANDOFF.md written — [N] sections, [M] decision rows, [K] known issues.`
 
 **Do not** create a dated archive copy — git history is the archive.
+
+---
+
+## Templates
+
+Three scaffold files live in `assets/` alongside this skill:
+
+- **`assets/HANDOFF.template.md`** — the six-section handoff structure with italic
+  placeholder prompts. Copy to `HANDOFF.md` at the project root when scaffolding a
+  new project.
+- **`assets/feature_list.template.json`** — empty proof ledger with field documentation.
+  Copy to `feature_list.json` at the project root. Fields (`id`, `title`, `passes`,
+  `e2e`) match what the `init.sh` preflight parses.
+- **`assets/adr/adr-template.md`** — Nygard/MADR ADR structure. Copy into `docs/adr/`
+  and number sequentially (e.g. `ADR-0001-title.md`).
+
+These are structure-only — no project-specific content. Fill the placeholders as the
+project accumulates decisions and verified features.
