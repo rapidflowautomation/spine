@@ -25,6 +25,13 @@ Templates use angle-bracket tokens (e.g. `<PRODUCT_NAME>`) with a "fill these in
 
 Early. The marketplace structure is in place; harness components land incrementally. Pin to a commit for stability until a tagged release exists.
 
+## MCP
+
+Spine bundles two MCP servers in `plugins/spine/.mcp.json`:
+
+- **context7** (`https://mcp.context7.com/mcp`) — live documentation lookup. Works out of the box, no key required.
+- **exa** (`https://mcp.exa.ai/mcp`) — web search. Works out of the box per the bundled config; if your exa usage tier requires an API key, set `EXA_API_KEY` in your environment and add a header entry to `.mcp.json`.
+
 ## License
 
 MIT — see [LICENSE](./LICENSE).
