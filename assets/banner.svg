@@ -1,0 +1,52 @@
+<svg viewBox="0 0 1280 340" xmlns="http://www.w3.org/2000/svg" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#18212F" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="32%" cy="46%" r="58%">
+      <stop offset="0%" stop-color="#F4A24B" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#F4A24B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cord" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F4A24B" stop-opacity="0.12"/>
+      <stop offset="50%" stop-color="#F4A24B" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#F4A24B" stop-opacity="0.12"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="340" fill="#0B0F17"/>
+  <rect width="1280" height="340" fill="url(#grid)"/>
+  <rect width="1280" height="340" fill="url(#glow)"/>
+  <rect x="0" y="0" width="1280" height="2" fill="#F4A24B" opacity="0.55"/>
+
+  <!-- Wordmark -->
+  <text x="74" y="170" font-size="118" font-weight="700" fill="#E9EEF5" letter-spacing="-5">spine</text>
+  <rect x="430" y="96" width="30" height="76" fill="#F4A24B"/>
+
+  <!-- Tagline -->
+  <text x="80" y="216" font-size="23" fill="#8C9AAD" letter-spacing="0.4">The Claude Code harness — packaged.</text>
+
+  <!-- Prompt lines -->
+  <text x="80" y="266" font-size="20" fill="#5C6878">$ <tspan fill="#F4A24B">/plugin</tspan> <tspan fill="#AEB9C7">marketplace add rapidflowautomation/spine</tspan></text>
+  <text x="80" y="294" font-size="20" fill="#5C6878">$ <tspan fill="#F4A24B">/plugin</tspan> <tspan fill="#AEB9C7">install spine@spine</tspan></text>
+
+  <!-- Footer tag -->
+  <text x="80" y="322" font-size="13" fill="#46505F" letter-spacing="2">MIT  ·  v1.0.0  ·  PORTFOLIO-GENERAL</text>
+
+  <!-- Vertical spine, right -->
+  <line x1="1150" y1="56" x2="1150" y2="300" stroke="url(#cord)" stroke-width="3"/>
+  <g fill="#F4A24B">
+    <rect x="1121" y="70" width="58" height="16" rx="8"/>
+    <rect x="1108" y="120" width="84" height="16" rx="8"/>
+    <rect x="1100" y="170" width="100" height="16" rx="8"/>
+    <rect x="1108" y="220" width="84" height="16" rx="8"/>
+    <rect x="1121" y="270" width="58" height="16" rx="8"/>
+  </g>
+  <g fill="#6C7A8C" font-size="16" text-anchor="end">
+    <text x="1086" y="83">hooks</text>
+    <text x="1072" y="133">rules</text>
+    <text x="1064" y="183">skills</text>
+    <text x="1072" y="233">scaffolds</text>
+    <text x="1086" y="283">mcp</text>
+  </g>
+</svg>
